@@ -16,7 +16,7 @@ Our Ethical Slogan is TAP (Transparency Accountability and Privacy)!
 
 ## B. Board Members
 
-### Aaston Kutcher
+### Ashton Kutcher
 According to Ashton Kutcher, an entrepreneur is someone who is always interested, always open to learn, consistently kind to others, and who has an unquenchable desire to serve others. Things start to happen when a person exemplifies these qualities in their heart and character. His enthusiasm and the success level in his investments have shown that for the success of the company, Mr. Kutcher is the best.
 
 ### Patrick Collison
