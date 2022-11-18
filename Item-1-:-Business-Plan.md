@@ -1,4 +1,5 @@
 ## A. Tip-It-Right
+The name of the company.
 
 ## B. Long-Term Vision Statement
 Our goals as a company are to develop an application and website that works restaurants to get reliable delivery drivers. We want the delivery drives to get a fair wage that is not taken away from them through in-app fees. We want to ensure a quality product that doesn’t exploit the restaurants or the delivery drivers. 
