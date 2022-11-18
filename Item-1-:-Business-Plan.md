@@ -29,4 +29,4 @@ We have personally experienced the problems that have occurred using our competi
 We would measure success with Tip-It-Right with a reliable app and a loyal customer base. We would also want to see more and more restaurants switching to our company. We also would like to see that people needing a job for a few hours to make some extra money using our app than that of our competitors. 
 
 ## Slogan
-Take the Mystery off tipping. 
+Take the Mystery off tipping! 
