@@ -1,7 +1,7 @@
 ## Company Name
 Tip_It_Right
 
-## Group 6
+## Group 6: Team Members
 * [Patrick Kranz](https://github.com/adhikarisarthak/tip_it_right/wiki/Item-1-:-Business-Plan#patrick-kranz--head-of-hr)
 * [Jyoti Gurung](https://github.com/adhikarisarthak/tip_it_right/wiki/Item-1-:-Business-Plan#jyoti-gurung--lead-researcher)
 * [Sarthak Adhikari](https://github.com/adhikarisarthak/tip_it_right/wiki/Item-1-:-Business-Plan#sarthak-adhikari--team-leader)
