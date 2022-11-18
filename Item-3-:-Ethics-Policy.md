@@ -1,7 +1,7 @@
 ## Our Ethical principles
 The company's vision, mission, goals, and objectives are described in the ethical policy's code of conduct. The ethical policy has a significant impact on how well the employees follow instructions and strive toward a common organizational objective in accordance with the concept of unity of direction. Additionally, the ethical policy serves as a representation of the business's corporate philosophy and value system. Moral dilemmas are frequently the result of subjective perceptions of what is good and wrong. These emotions and convictions are often not shared by all people. Company ethics comprise codes of behavior that one will use to differentiate between right and wrong actions and will provide the answers to two issues, such as how company policymakers determine what is ethical in conducting business.
 
-## Objectives of Tip It Right
+## A. Objectives of Tip It Right
 
 ### Transparency
 Today, Transparency is essential in all relationships, whether they are personal or professional. Business practices that are opaque and unethical will be exposed in the current era of commerce; the question is not whether, but when. Brand harm can result from this could be. Our company recognizes that the drivers and customers are not getting or paying for the service and the middleman (food delivery companies) are getting all the profit. The business may claim that the drivers are receiving a guaranteed payment for each delivery. However, this makes it difficult for customers to see who they are truly tipping. Of course, shoppers may avoid this problem by giving the dasher a gratuity in cash. However, up until this point, most users were unaware that the in-app tips they left were supporting a wealthy business rather than suffering gig economy employees. Beyond placing an unwarranted ethical responsibility on consumers, one major issue with the cash tipping solution is that many large users of services like Door Dash are millennials, who are more inclined to live a cashless lifestyle. Now that they know that a portion of the tip will go to the business and not the dasher, their dilemma is whether or not to tip using the app. Perhaps they leave no tip at all? We are going to make the things as transparent as possible for the drivers and customers so there is no sneaky way of not paying the individuals.
@@ -14,7 +14,7 @@ Every privacy program should take notice of information collecting into account.
 
 Our Ethical Slogan is TAP (Transparency Accountability and Privacy)!
 
-## 3 Board Members
+## C. Board Members
 
 ### Aaston Kutcher
 According to Ashton Kutcher, an entrepreneur is someone who is always interested, always open to learn, consistently kind to others, and who has an unquenchable desire to serve others. Things start to happen when a person exemplifies these qualities in their heart and character. His enthusiasm and the success level in his investments have shown that for the success of the company, Mr. Kutcher is the best.
