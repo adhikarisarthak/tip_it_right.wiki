@@ -1,5 +1,6 @@
-![](https://cdn.pixabay.com/photo/2016/06/13/13/39/pizza-1454239_960_720.png)## Company Name
-Tip_It_Right
+#Tip_It_Right
+![](https://cdn.pixabay.com/photo/2016/06/13/13/39/pizza-1454239_960_720.png)
+
 
 ## Group 6: Team Members
 * [Patrick Kranz](https://github.com/adhikarisarthak/tip_it_right/wiki/Item-1-:-Business-Plan#patrick-kranz--head-of-hr)
