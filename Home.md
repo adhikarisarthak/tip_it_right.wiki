@@ -8,4 +8,4 @@ Group 6: Patrick Kranz, Jyoti Gurung, Sarthak Adhikari, Aastha Sharma
 
 [[Item 3 : Ethics Policy]]
 
-[[Item 4 : Experimentation]]
+[[Item 4 : Experimentation & Priorities]]
