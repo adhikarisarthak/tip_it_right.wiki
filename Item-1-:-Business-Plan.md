@@ -13,8 +13,9 @@ We could offer to work alongside a current company like Yelp to replace their de
 <img src="https://user-images.githubusercontent.com/117057594/202807981-fd72e563-816c-4928-af98-0f0f178322cb.png" height="250" width="175"/>
 ### Sarthak Adhikari – Team Leader
 Sarthak is the ideal team leader who can keep an eye on his time to ensure deadlines are met. He has organizational skills along with technical skills to ensure a leader who can also assist the development. His personal experience with servers and microcomputers brings knowledge of different computers to develop our company.
+
 	
-<img scr="https://user-images.githubusercontent.com/117057594/202807961-384c5c8e-9bdf-4c0c-bd0e-6bba82921303.png"/> 
+![Jyoti](https://user-images.githubusercontent.com/117057594/202807961-384c5c8e-9bdf-4c0c-bd0e-6bba82921303.png)
 ### Jyoti Gurung – Lead Researcher
 Jyoti brings the ability to find resources to help improve any project that is currently being worked on. She is also able to bring in experience a programmer has to assist development of the companies' applications. 
  	
