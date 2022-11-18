@@ -17,4 +17,8 @@
 
 [[Item 4 : Experimentation and Priorities]]
 
+[[Links]]
+
+[[Trello Schedule]]
+
 ## 📽 YouTube Video Link
