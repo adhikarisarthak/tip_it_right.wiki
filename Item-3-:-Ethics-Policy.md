@@ -1,1 +1,26 @@
-lorem
+## Our Ethical principles
+The company's vision, mission, goals, and objectives are described in the ethical policy's code of conduct. The ethical policy has a significant impact on how well the employees follow instructions and strive toward a common organizational objective in accordance with the concept of unity of direction. Additionally, the ethical policy serves as a representation of the business's corporate philosophy and value system. Moral dilemmas are frequently the result of subjective perceptions of what is good and wrong. These emotions and convictions are often not shared by all people. Company ethics comprise codes of behavior that one will use to differentiate between right and wrong actions and will provide the answers to two issues, such as how company policymakers determine what is ethical in conducting business.
+
+## Objectives of Tip It Right
+
+### Transparency
+Today, Transparency is essential in all relationships, whether they are personal or professional. Business practices that are opaque and unethical will be exposed in the current era of commerce; the question is not whether, but when. Brand harm can result from this could be. Our company recognizes that the drivers and customers are not getting or paying for the service and the middleman (food delivery companies) are getting all the profit. The business may claim that the drivers are receiving a guaranteed payment for each delivery. However, this makes it difficult for customers to see who they are truly tipping. Of course, shoppers may avoid this problem by giving the dasher a gratuity in cash. However, up until this point, most users were unaware that the in-app tips they left were supporting a wealthy business rather than suffering gig economy employees. Beyond placing an unwarranted ethical responsibility on consumers, one major issue with the cash tipping solution is that many large users of services like Door Dash are millennials, who are more inclined to live a cashless lifestyle. Now that they know that a portion of the tip will go to the business and not the dasher, their dilemma is whether or not to tip using the app. Perhaps they leave no tip at all? We are going to make the things as transparent as possible for the drivers and customers so there is no sneaky way of not paying the individuals.
+
+### Accountability
+Accountability is taking ownership of one's duty to act in an honest and moral manner toward others. In the business sector, a corporation is responsible to its shareholders, staff, and the larger community in which it works. Accountability in a broader sense is a readiness to be evaluated on performance. The idea of accountability is now central to a company. It is especially pertinent to the accounting procedures used by a business to create the financial reports it submits to the government and its shareholders. A business cannot maintain the trust of its customers, regulators, or the markets without checks, balances, and consequences for wrongdoing.
+
+### Privacy
+Every privacy program should take notice of information collecting into account. People have a right to know when information about them is being gathered. There are almost any exceptions to this rule, and in certain circumstances it may even be required by law in accordance with privacy legislation. Regardless of the motivation, it is ethically wrong to acquire someone's personal information without providing them any advance warning. A person should always be notified that their information is being gathered, as well as why it's being collected and who they may contact if they have any queries about it, unless they are the subject of approved surveillance.
+
+Our Ethical Slogan is TAP (Transparency Accountability and Privacy)!
+
+## 3 Board Members
+
+### Aaston Kutcher
+According to Ashton Kutcher, an entrepreneur is someone who is always interested, always open to learn, consistently kind to others, and who has an unquenchable desire to serve others. Things start to happen when a person exemplifies these qualities in their heart and character. His enthusiasm and the success level in his investments have shown that for the success of the company, Mr. Kutcher is the best.
+
+### Patrick Collison
+Collison is Stripe's co-founder and CEO. Stripe is a mobile payments firm that is utilized by businesses including Twitter, Salesforce, and Lyft. In July 2022, the San Francisco-based business was valued at over $70 billion. Since its inception, it has gotten more than $2 billion in capital altogether. Since, he founded Stripe and lot of the companies use his platform for the transactions we can use his consultation to make our product a successful one with price transparency.
+
+### Marc Lore
+Billionaire ex-Walmart exec Marc Lore is now the CEO of a food delivery startup. He himself has a startup that is related to food delivery however in this case we can use each other's skills for benefit. We can use his investments and resources and make him the member of our board to get more market insights.
