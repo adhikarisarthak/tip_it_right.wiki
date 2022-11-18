@@ -10,7 +10,7 @@ The primary way our company would be funded is through a loan through an investm
 We could offer to work alongside a current company like Yelp to replace their delivery system. Currently Yelp relies mostly on third party apps or restaurant websites. We could offer to work exclusively with Yelp to offer a better delivery experience. Users can view menus, pictures, and reviews from Yelp than order delivery through us from Yelp. 
 
 ## D. Team
-![Sartak](https://user-images.githubusercontent.com/117057594/202807981-fd72e563-816c-4928-af98-0f0f178322cb.png)
+![Sartak](https://user-images.githubusercontent.com/117057594/202807981-fd72e563-816c-4928-af98-0f0f178322cb.png =175x250)
 ### Sarthak Adhikari – Team Leader
 Sarthak is the ideal team leader who can keep an eye on his time to ensure deadlines are met. He has organizational skills along with technical skills to ensure a leader who can also assist the development. His personal experience with servers and microcomputers brings knowledge of different computers to develop our company.
 	
