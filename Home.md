@@ -1,4 +1,4 @@
-## Company Name
+![](https://cdn.pixabay.com/photo/2016/06/13/13/39/pizza-1454239_960_720.png)## Company Name
 Tip_It_Right
 
 ## Group 6: Team Members
