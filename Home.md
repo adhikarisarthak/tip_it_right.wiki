@@ -3,7 +3,7 @@ Tip_It_Right
 
 ## Group 6
 * Patrick Kranz
-* Jyoti Gurung
+* [Jyoti Gurung](https://github.com/adhikarisarthak/tip_it_right/wiki/Item-1-:-Business-Plan#jyoti-gurung--lead-researcher)
 * [Sarthak Adhikari](https://github.com/adhikarisarthak/tip_it_right/wiki/Item-1-:-Business-Plan#sarthak-adhikari--team-leader)
 * Aastha Sharma
 
