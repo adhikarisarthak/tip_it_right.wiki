@@ -20,7 +20,6 @@ Sarthak is the ideal team leader who can keep an eye on his time to ensure deadl
 ### Jyoti Gurung – Lead Researcher
 Jyoti brings the ability to find resources to help improve any project that is currently being worked on. She is also able to bring in experience a programmer has to assist development of the companies' applications. 
 
- 	
 <img src="https://user-images.githubusercontent.com/117057594/202807937-b8c6fbea-26ab-455d-9617-06d752e08678.png" width=175 height=250> 
 
 ### Patrick Kranz – Head of HR
