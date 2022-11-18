@@ -19,12 +19,16 @@ Sarthak is the ideal team leader who can keep an eye on his time to ensure deadl
 <img src="https://user-images.githubusercontent.com/117057594/202807961-384c5c8e-9bdf-4c0c-bd0e-6bba82921303.png" width=175 height=250 >
 ### Jyoti Gurung – Lead Researcher
 Jyoti brings the ability to find resources to help improve any project that is currently being worked on. She is also able to bring in experience a programmer has to assist development of the companies' applications. 
+
  	
 <img src="https://user-images.githubusercontent.com/117057594/202807937-b8c6fbea-26ab-455d-9617-06d752e08678.png" width=175 height=250> 
+
 ### Patrick Kranz – Head of HR
 Patrick can break the ice and talk to people to ensure that they are capable to finish their task. He has an eye for improvement, constantly finding ways to improve projects to ensure a better product.
 
+
 <img src="https://user-images.githubusercontent.com/117057594/202808012-4f00825c-8ab5-43bc-853e-f962a49e882e.png" width=175 height=250>
+
 ### Aastha Sharma – Lead Developer
 Her friendly demeanor makes her ability to network easy for her. She has experience in most programming languages and her knowledge ensure the best coding results that any team can follow.
 
