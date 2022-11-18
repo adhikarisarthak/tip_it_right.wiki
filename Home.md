@@ -1,5 +1,5 @@
 # Tip It Right!
-![](https://cdn.pixabay.com/photo/2016/05/30/14/10/delivery-guy-1424808_960_720.png)
+<img src="https://cdn.pixabay.com/photo/2016/05/30/14/10/delivery-guy-1424808_960_720.png" width="200" height="400" />
 
 
 ## Group 6: Team Members
