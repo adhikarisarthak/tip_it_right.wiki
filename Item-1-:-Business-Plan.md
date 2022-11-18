@@ -28,4 +28,5 @@ We have personally experienced the problems that have occurred using our competi
 	Our biggest milestone at the beginning of our companies start would be the development of a reliable application. This app would have to be easy to use, secure, and reliable to all the parties involved. Next milestone would be to figure out how to fiscally ensure the long-term survival of our company. Then the next milestone is to roll out our app in a city. Once we app is gaining customers, we start to expand to other markets across the country. 
 We would measure success with Tip-It-Right with a reliable app and a loyal customer base. We would also want to see more and more restaurants switching to our company. We also would like to see that people needing a job for a few hours to make some extra money using our app than that of our competitors. 
 
-Slogan: Take the Mystery off tipping. 
+## Slogan
+Take the Mystery off tipping. 
