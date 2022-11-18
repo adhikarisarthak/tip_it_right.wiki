@@ -8,7 +8,7 @@
 * [Sarthak Adhikari](https://github.com/adhikarisarthak/tip_it_right/wiki/Item-1-:-Business-Plan#sarthak-adhikari--team-leader)
 * [Aastha Sharma](https://github.com/adhikarisarthak/tip_it_right/wiki/Item-1-:-Business-Plan#aastha-sharma--lead-developer)
 
-## ✒Table of Contents
+## ✒ Table of Contents
 [[Item 1 : Business Plan]]
 
 [[Item 2 : Cultural Policy]]
