@@ -10,17 +10,17 @@ The primary way our company would be funded is through a loan through an investm
 We could offer to work alongside a current company like Yelp to replace their delivery system. Currently Yelp relies mostly on third party apps or restaurant websites. We could offer to work exclusively with Yelp to offer a better delivery experience. Users can view menus, pictures, and reviews from Yelp than order delivery through us from Yelp. 
 
 ## D. Team
-Sarthak Adhikari – Team Leader
+### Sarthak Adhikari – Team Leader
 Sarthak is the ideal team leader who can keep an eye on his time to ensure deadlines are met. He has organizational skills along with technical skills to ensure a leader who can also assist the development. His personal experience with servers and microcomputers brings knowledge of different computers to develop our company.
 	 
-Jyoti Gurung – Lead Researcher
+### Jyoti Gurung – Lead Researcher
 Jyoti brings the ability to find resources to help improve any project that is currently being worked on. She is also able to bring in experience has a programmer to assist development of the companies' applications. 
- 
-Aastha Sharma – Lead Developer
-Her friendly demeanor makes her ability to network easy for her. She has experience in most programming languages and her knowledge ensure the best coding results that any team can follow.
  	 
-Patrick Kranz – Head of HR
-Patrick can break the ice and talk to people to ensure that they are capable to finish their task. He has an eye for improvement, constantly finding ways to improve projects to ensure a better product. 
+### Patrick Kranz – Head of HR
+Patrick can break the ice and talk to people to ensure that they are capable to finish their task. He has an eye for improvement, constantly finding ways to improve projects to ensure a better product.
+
+### Aastha Sharma – Lead Developer
+Her friendly demeanor makes her ability to network easy for her. She has experience in most programming languages and her knowledge ensure the best coding results that any team can follow.
 
 
 ## E. Strategy	
