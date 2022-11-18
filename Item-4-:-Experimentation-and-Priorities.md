@@ -12,14 +12,15 @@ Make cheap or free Prototype by using following tools and methods:
 * It gives you the opportunity to build relationship and add tremendous value to your ideal customer long before you ask for sale.
 * This builds your authority in your space as well as building trust with your ideal customers.
 * Build an email list for you content creating channel:
+## Figma
 * We can make the sample website using Figma:
 * Figma is an amazing web-based graphics editing and user design app tool and it is free tool with no cost. 
 * We can use It to build a prototype for our website and app. 
-* With this tool we know how the website design and app look and feels  like.
+* With this tool we know how the website design and app look and feels like.
 * It is clickable so; it will also give a general idea on how the website will function.
 * We can showcase it to our audience. With the prototype website and app, we can better demonstrate the goal and ethical values of our company and also show how the design functions.
 * We will be able to make changes and customize the prototype’s design and functions according to our goals and needs.
-* Interactive prototype with MS PowerPoint.
+## Interactive prototype with MS PowerPoint.
 * Microsoft PowerPoint is also a very powerful tool to create interactive prototypes for websites and apps. 
 * Creating MS PowerPoint is also having no cost.
 * It is also a great tool to look and find how the website and app design looks and feels like.
@@ -29,6 +30,7 @@ Make cheap or free Prototype by using following tools and methods:
 * We can also find out what their needs are. Using our findings, we can customize the project’s website, services, and ethical values accordingly.
 * We can also meet local delivery drivers to get their feedback on our project.
 * We can use all feedbacks and findings to calculate and give the shops and the delivery drivers better incentives for their service and time.
+## Free but limited version
 * Offering a free but limited version of the product in real market
 * Eventually after our regular content and researching we can lunch a real website and app to the real users.
 * It will provide us with real reviews and experience.
