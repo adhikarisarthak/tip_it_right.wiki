@@ -1,0 +1,1 @@
+[Tip It Right Trello Board](https://trello.com/invite/b/9Chk7Xtf/20a57c0a39d9ae5f73e2a6ad8d1117a6/tip-it-rightschedule)
