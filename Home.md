@@ -5,7 +5,7 @@ Tip_It_Right
 * [Patrick Kranz](https://github.com/adhikarisarthak/tip_it_right/wiki/Item-1-:-Business-Plan#patrick-kranz--head-of-hr)
 * [Jyoti Gurung](https://github.com/adhikarisarthak/tip_it_right/wiki/Item-1-:-Business-Plan#jyoti-gurung--lead-researcher)
 * [Sarthak Adhikari](https://github.com/adhikarisarthak/tip_it_right/wiki/Item-1-:-Business-Plan#sarthak-adhikari--team-leader)
-* Aastha Sharma
+* [Aastha Sharma](https://github.com/adhikarisarthak/tip_it_right/wiki/Item-1-:-Business-Plan#aastha-sharma--lead-developer)
 
 ## Table of Contents
 [[Item 1 : Business Plan]]
