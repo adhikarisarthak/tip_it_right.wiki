@@ -40,7 +40,7 @@ Make cheap or free Prototype by using following tools and methods:
 * It will pave the road to reach more satisfied users and create a successful product with broader services and better incentivized shops and drivers.
 
 
-## B. Priorities
+# B. Priorities
 
 First, we can start by opening a YouTube channel or weekly article on the vlog or regular podcast episode or some other social media content.
 This creates valuable content about company’s ideas and ethical values that will be available and easily accessible to many people.
