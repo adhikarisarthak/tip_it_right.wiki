@@ -4,14 +4,14 @@ Make cheap or free Prototype by using following tools and methods:
 
 ## OKR's
 
-### Driver
+### Driver Level
 Usability study where 300 Drivers of our product with a distribution over our customer demographics of the Bay Area.
 
 1) on a ranking of 1-10(1 worst to 10 the best) we asked the test users and drivers to rate this product/ service overall
 2) We asked the users and drivers if they would recommend this product to others - yes / no
 3) We asked the test users to rank the tip transparency feature of the product/service (1 worst to 10 the best)
 
-### User
+### User Level
 We will analyze data with 300 users and for user acceptance rate based on questionnaire answers
 
 Another experiment involves experts observing users using the product/service and ranking use. Specifically:
@@ -21,7 +21,7 @@ Another experiment involves experts observing users using the product/service an
 3) See how much users enjoy using it. 
 4) Identify problems and their severity.
 
-### Restaurants
+### Provider Level [Restaurants]
 We will analyze data with 300 Restaurants and for Restaurant employee's acceptance rate based on questionnaire answers
 
 Another experiment involves experts observing users using the product/service and ranking use. Specifically:
