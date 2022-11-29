@@ -49,3 +49,23 @@ This creates valuable content about company’s ideas and ethical values that wi
 The social media content can reach out to the audience who can be our potential customer.
 Through this method we can openly and clearly share our company’s goal and ethical values to the audiences. For instance, there we can talk about our company’s goal support and to incentivize the restaurants and deliver drives for their service and hard work instead of the middleman such as companies like Door dash.
 With this we can also build relationship with our audience and gain their trust.
+
+## OKR's
+
+### First
+Usability study where 300 users and 300 Drivers of our product with a distribution over your customer demographics of the Bay Area.
+
+1) on a ranking of 1-10(1 worst to 10 the best) we asked the test users and drivers to rate this product/ service overall
+
+2) We asked the users and drivers if they would recommend this product to others - yes / no
+
+3) We asked the test users to rank the tip transparency feature of the product/service (1 worst to 10 the best)
+
+### Second
+Then will analyze data for user acceptance rate based on questionnaire answers
+
+Another experiment involves experts observing users using the product/service and ranking use. Specifically:
+ 1) Determine whether testers can complete tasks successfully and independently.
+ 2) Assess their performance and mental state as they try to complete tasks, to see how well your design works. 
+ 3) See how much users enjoy using it. 
+ 4) Identify problems and their severity.
