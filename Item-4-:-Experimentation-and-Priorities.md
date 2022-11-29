@@ -69,7 +69,7 @@ We will analyze data with 300 users and for user acceptance rate based on questi
 Another experiment involves experts observing users using the product/service and ranking use. Specifically:
 
  1) Determine whether testers can complete tasks successfully and independently.
- 2) Assess their performance and mental state as they try to complete tasks, to see how well your design works. 
+ 2) Assess their performance and mental state as they try to complete tasks, to see how well our design works. 
  3) See how much users enjoy using it. 
  4) Identify problems and their severity.
 
@@ -80,6 +80,6 @@ We will analyze data with 300 Restaurants and for Restaurant employee's acceptan
 Another experiment involves experts observing users using the product/service and ranking use. Specifically:
 
  1) Determine whether testers can complete tasks successfully and independently.
- 2) Assess their performance and mental state as they try to complete tasks, to see how well your design works. 
+ 2) Assess their performance and mental state as they try to complete tasks, to see how well our design works. 
  3) See how much users enjoy using it.
  4) Identify problems and their severity.
