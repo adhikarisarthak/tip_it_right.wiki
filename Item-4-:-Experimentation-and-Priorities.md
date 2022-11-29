@@ -71,7 +71,7 @@ Another experiment involves experts observing users using the product/service an
 
 # B. Priorities
 
-First, we can start by opening a YouTube channel or weekly article on the vlog or regular podcast episode or some other social media content.
+First, we can start by doing the inhouse testing in the 3 levels mentioned above. Then we go with the real world users with the Bay Area population. This testing is incentivized with gift cards and app coupons. Then we can start by opening a YouTube channel or weekly article on the vlog or regular podcast episode or some other social media content.
 This creates valuable content about company’s ideas and ethical values that will be available and easily accessible to many people.
 The social media content can reach out to the audience who can be our potential customer.
 Through this method we can openly and clearly share our company’s goal and ethical values to the audiences. For instance, there we can talk about our company’s goal support and to incentivize the restaurants and deliver drives for their service and hard work instead of the middleman such as companies like Door dash.
