@@ -1,4 +1,6 @@
 # 🍜 Tip It Right Deliveries
+Take the Mystery off tipping!
+
 ## 🥇 Group 6
 * [Patrick Kranz](https://github.com/adhikarisarthak/tip_it_right/wiki/Item-1-:-Business-Plan#patrick-kranz--head-of-hr)
 * [Jyoti Gurung](https://github.com/adhikarisarthak/tip_it_right/wiki/Item-1-:-Business-Plan#jyoti-gurung--lead-researcher)
