@@ -2,8 +2,6 @@
 
 Make cheap or free Prototype by using following tools and methods:
 
-## OKR's
-
 ### Driver Level
 Usability study where 300 Drivers of our product with a distribution over our customer demographics of the Bay Area.
 
