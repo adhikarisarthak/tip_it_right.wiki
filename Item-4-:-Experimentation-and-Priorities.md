@@ -2,6 +2,38 @@
 
 Make cheap or free Prototype by using following tools and methods:
 
+## OKR's
+
+### Driver
+
+Usability study where 300 Drivers of our product with a distribution over our customer demographics of the Bay Area.
+
+1) on a ranking of 1-10(1 worst to 10 the best) we asked the test users and drivers to rate this product/ service overall
+2) We asked the users and drivers if they would recommend this product to others - yes / no
+3) We asked the test users to rank the tip transparency feature of the product/service (1 worst to 10 the best)
+
+### User
+
+We will analyze data with 300 users and for user acceptance rate based on questionnaire answers
+
+Another experiment involves experts observing users using the product/service and ranking use. Specifically:
+
+1) Determine whether testers can complete tasks successfully and independently.
+2) Assess their performance and mental state as they try to complete tasks, to see how well our design works. 
+3) See how much users enjoy using it. 
+4) Identify problems and their severity.
+
+### Restaurants
+
+We will analyze data with 300 Restaurants and for Restaurant employee's acceptance rate based on questionnaire answers
+
+Another experiment involves experts observing users using the product/service and ranking use. Specifically:
+
+1) Determine whether testers can complete tasks successfully and independently.
+2) Assess their performance and mental state as they try to complete tasks, to see how well our design works. 
+3) See how much users enjoy using it.
+4) Identify problems and their severity.
+
 ## Content creating
 * Open a YouTube channel or weekly article on the vlog or regular podcast episode or other social media content.
 * All these platforms are free to use or with little cost to pay. Moreover, social media is a great platform and a way to reach large audience.
@@ -49,35 +81,3 @@ This creates valuable content about company’s ideas and ethical values that wi
 The social media content can reach out to the audience who can be our potential customer.
 Through this method we can openly and clearly share our company’s goal and ethical values to the audiences. For instance, there we can talk about our company’s goal support and to incentivize the restaurants and deliver drives for their service and hard work instead of the middleman such as companies like Door dash.
 With this we can also build relationship with our audience and gain their trust.
-
-## OKR's
-
-### Driver
-
-Usability study where 300 Drivers of our product with a distribution over our customer demographics of the Bay Area.
-
-1) on a ranking of 1-10(1 worst to 10 the best) we asked the test users and drivers to rate this product/ service overall
-2) We asked the users and drivers if they would recommend this product to others - yes / no
-3) We asked the test users to rank the tip transparency feature of the product/service (1 worst to 10 the best)
-
-### User
-
-We will analyze data with 300 users and for user acceptance rate based on questionnaire answers
-
-Another experiment involves experts observing users using the product/service and ranking use. Specifically:
-
-1) Determine whether testers can complete tasks successfully and independently.
-2) Assess their performance and mental state as they try to complete tasks, to see how well our design works. 
-3) See how much users enjoy using it. 
-4) Identify problems and their severity.
-
-### Restaurants
-
-We will analyze data with 300 Restaurants and for Restaurant employee's acceptance rate based on questionnaire answers
-
-Another experiment involves experts observing users using the product/service and ranking use. Specifically:
-
-1) Determine whether testers can complete tasks successfully and independently.
-2) Assess their performance and mental state as they try to complete tasks, to see how well our design works. 
-3) See how much users enjoy using it.
-4) Identify problems and their severity.
