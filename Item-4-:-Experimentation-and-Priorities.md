@@ -53,7 +53,7 @@ With this we can also build relationship with our audience and gain their trust.
 ## OKR's
 
 ### First
-Usability study where 300 users and 300 Drivers of our product with a distribution over your customer demographics of the Bay Area.
+Usability study where 300 users and 300 Drivers of our product with a distribution over our customer demographics of the Bay Area.
 
 1) on a ranking of 1-10(1 worst to 10 the best) we asked the test users and drivers to rate this product/ service overall
 
