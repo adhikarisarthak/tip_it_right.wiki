@@ -29,7 +29,9 @@ Another experiment involves experts observing users using the product/service an
 3) See how much users enjoy using it.
 4) Identify problems and their severity.
 
-## Content creating
+## Content creation
+
+### YouTube
 * Open a YouTube channel or weekly article on the vlog or regular podcast episode or other social media content.
 * All these platforms are free to use or with little cost to pay. Moreover, social media is a great platform and a way to reach large audience.
 * Talk about company’s goal and ethical values. Such as how money for deliver services is going to the middleman (Tech companies like Door dash) instead of the drivers and the restaurants.
@@ -39,7 +41,7 @@ Another experiment involves experts observing users using the product/service an
 * It gives you the opportunity to build relationship and add tremendous value to your ideal customer long before you ask for sale.
 * This builds your authority in your space as well as building trust with your ideal customers.
 * Build an email list for you content creating channel:
-## Figma
+### Figma
 * We can make the sample website using Figma:
 * Figma is an amazing web-based graphics editing and user design app tool and it is free tool with no cost. 
 * We can use It to build a prototype for our website and app. 
@@ -47,7 +49,7 @@ Another experiment involves experts observing users using the product/service an
 * It is clickable so; it will also give a general idea on how the website will function.
 * We can showcase it to our audience. With the prototype website and app, we can better demonstrate the goal and ethical values of our company and also show how the design functions.
 * We will be able to make changes and customize the prototype’s design and functions according to our goals and needs.
-## Interactive prototype with MS PowerPoint.
+### Interactive prototype with MS PowerPoint.
 * Microsoft PowerPoint is also a very powerful tool to create interactive prototypes for websites and apps. 
 * Creating MS PowerPoint is also having no cost.
 * It is also a great tool to look and find how the website and app design looks and feels like.
@@ -57,7 +59,7 @@ Another experiment involves experts observing users using the product/service an
 * We can also find out what their needs are. Using our findings, we can customize the project’s website, services, and ethical values accordingly.
 * We can also meet local delivery drivers to get their feedback on our project.
 * We can use all feedbacks and findings to calculate and give the shops and the delivery drivers better incentives for their service and time.
-## Free but limited version
+### Free but limited version
 * Offering a free but limited version of the product in real market
 * Eventually after our regular content and researching we can lunch a real website and app to the real users.
 * It will provide us with real reviews and experience.
