@@ -9,6 +9,14 @@ Usability study where 300 Drivers of our product with a distribution over our cu
 2) We asked the users and drivers if they would recommend this product to others in terms of yes / no
 3) We asked the test users to rank the tip transparency feature of the product/service (1 worst to 10 the best)
 
+Another experiment involves experts observing users using the product/service and ranking use. Specifically:
+
+1) Determine whether testers can complete tasks successfully and independently.
+2) Assess their performance and mental state as they try to complete tasks, to see how well our design works. 
+3) See how much users enjoy using it. 
+4) Identify problems and their severity.
+
+
 ### User Level
 We will analyze data with 300 users and for user acceptance rate based on questionnaire answers
 
