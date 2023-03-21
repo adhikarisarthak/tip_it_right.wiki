@@ -2,10 +2,10 @@
 Take the Mystery off tipping!
 
 ## 🥇 Group 6
-* [Patrick Kranz](https://github.com/adhikarisarthak/tip_it_right/wiki/Item-1-:-Business-Plan#patrick-kranz--head-of-hr)
-* [Jyoti Gurung](https://github.com/adhikarisarthak/tip_it_right/wiki/Item-1-:-Business-Plan#jyoti-gurung--lead-researcher)
-* [Sarthak Adhikari](https://github.com/adhikarisarthak/tip_it_right/wiki/Item-1-:-Business-Plan#sarthak-adhikari--team-leader)
-* [Aastha Sharma](https://github.com/adhikarisarthak/tip_it_right/wiki/Item-1-:-Business-Plan#aastha-sharma--lead-developer)
+* Patrick Kranz
+* Jyoti Gurung
+* Sarthak Adhikari
+* Aastha Sharma
 
 ## ✒ Table of Contents
 [[Item 1 : Business Plan]]
