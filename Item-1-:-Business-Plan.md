@@ -7,21 +7,7 @@ Why should the app makers take large amounts of the profit from the drivers? Why
 
 ## C. External Opportunities
 The primary way our company would be funded is through a loan through an investment company or bank. We could appeal to an angel investor who has had a poor experience with the current apps on the market. Another way our company can get the funds to start is through a crowdfunding campaign. We can offer doners a discount or mention in the app. We would use websites like Kickstarter or Indiegogo to achieve this goal.
-We could offer to work alongside a current company like Yelp to replace their delivery system. Currently Yelp relies mostly on third party apps or restaurant websites. We could offer to work exclusively with Yelp to offer a better delivery experience. Users can view menus, pictures, and reviews from Yelp than order delivery through us from Yelp. 
-
-## D. Team
-
-### Brooklyn – Developer
-Brooklyn is the ideal team leader who can keep an eye on his time to ensure deadlines are met. He has organizational skills along with technical skills to ensure a leader who can also assist the development. His personal experience with servers and microcomputers brings knowledge of different computers to develop our company.
-
-
-### Triet Nyugen – Developer
-Triet brings the ability to find resources to help improve any project that is currently being worked on. She is also able to bring in experience a programmer has to assist development of the companies' applications. 
-
-
-### Sarthak Adhikari – Developer
-Sarthak can break the ice and talk to people to ensure that they are capable to finish their task. He has an eye for improvement, constantly finding ways to improve projects to ensure a better product.
-
+We could offer to work alongside a current company like Yelp to replace their delivery system. Currently Yelp relies mostly on third party apps or restaurant websites. We could offer to work exclusively with Yelp to offer a better delivery experience. Users can view menus, pictures, and reviews from Yelp than order delivery through us from Yelp.
 
 ## E. Strategy	
 We have personally experienced the problems that have occurred using our competitors apps like Uber Eats and Door Dash. We have seen how restaurants have blocked out deliveries due to negative feedback from customers. We have experienced missing orders, items not delivered with care, and even stolen items. We want to develop this company to push our competitors to either change their policy or close altogether. We want this company to be fair, honest, and develop trust that all parties can rely on. We want to push away from the idea our competitors have that the drivers are exploitable. Our competitors take a percentage off the top from the restaurants and take tips from the drivers. We want to ensure a fair wage to our drivers to account for their time and wear on their vehicles. 
