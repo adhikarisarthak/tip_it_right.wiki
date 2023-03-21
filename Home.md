@@ -7,7 +7,7 @@ My Life Planner is a diary management system that enables users to securely and 
 * [Sarthak Adhikari](https://github.com/adhikarisarthak/tip_it_right/wiki/Item-1-:-Business-Plan#sarthak-adhikari--developer)
 
 ## ✒ Table of Contents
-[[Item 1 : Business Plan]]
+[[Item 1 : Objectives]]
 
 [[Item 2 : Cultural Policy]]
 
