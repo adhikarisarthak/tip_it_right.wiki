@@ -2,7 +2,7 @@
 Take the Mystery off tipping!
 
 ## 🥇 Group 6
-* [Brooklyn]
+* [Brooklyn](https://github.com/adhikarisarthak/tip_it_right/wiki/Item-1-:-Business-Plan#brooklyn--developer)
 * [Triet Nguyen]
 * [Sarthak Adhikari]
 
