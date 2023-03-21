@@ -10,27 +10,17 @@ The primary way our company would be funded is through a loan through an investm
 We could offer to work alongside a current company like Yelp to replace their delivery system. Currently Yelp relies mostly on third party apps or restaurant websites. We could offer to work exclusively with Yelp to offer a better delivery experience. Users can view menus, pictures, and reviews from Yelp than order delivery through us from Yelp. 
 
 ## D. Team
-<img src="https://user-images.githubusercontent.com/117057594/202807981-fd72e563-816c-4928-af98-0f0f178322cb.png" width=175 height=250>
 
-### Sarthak Adhikari – Team Leader
-Sarthak is the ideal team leader who can keep an eye on his time to ensure deadlines are met. He has organizational skills along with technical skills to ensure a leader who can also assist the development. His personal experience with servers and microcomputers brings knowledge of different computers to develop our company.
-
-	
-![Jyoti](https://user-images.githubusercontent.com/117057594/202807961-384c5c8e-9bdf-4c0c-bd0e-6bba82921303.png)
-### Jyoti Gurung – Lead Researcher
-Jyoti brings the ability to find resources to help improve any project that is currently being worked on. She is also able to bring in experience a programmer has to assist development of the companies' applications. 
+### Brooklyn – Developer
+Brooklyn is the ideal team leader who can keep an eye on his time to ensure deadlines are met. He has organizational skills along with technical skills to ensure a leader who can also assist the development. His personal experience with servers and microcomputers brings knowledge of different computers to develop our company.
 
 
+### Triet Nyugen – Developer
+Triet brings the ability to find resources to help improve any project that is currently being worked on. She is also able to bring in experience a programmer has to assist development of the companies' applications. 
 
 
-![Patrick](https://user-images.githubusercontent.com/117057594/202807937-b8c6fbea-26ab-455d-9617-06d752e08678.png) 
-### Patrick Kranz – Head of HR
-Patrick can break the ice and talk to people to ensure that they are capable to finish their task. He has an eye for improvement, constantly finding ways to improve projects to ensure a better product.
-
-
-![Aastha](https://user-images.githubusercontent.com/117057594/202808012-4f00825c-8ab5-43bc-853e-f962a49e882e.png)
-### Aastha Sharma – Lead Developer
-Her friendly demeanor makes her ability to network easy for her. She has experience in most programming languages and her knowledge ensure the best coding results that any team can follow.
+### Sarthak Adhikari – Developer
+Sarthak can break the ice and talk to people to ensure that they are capable to finish their task. He has an eye for improvement, constantly finding ways to improve projects to ensure a better product.
 
 
 ## E. Strategy	
