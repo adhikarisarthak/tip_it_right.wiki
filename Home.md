@@ -4,7 +4,7 @@ Take the Mystery off tipping!
 ## 🥇 Group 6
 * [Brooklyn](https://github.com/adhikarisarthak/tip_it_right/wiki/Item-1-:-Business-Plan#brooklyn--developer)
 * [Triet Nguyen](https://github.com/adhikarisarthak/tip_it_right/wiki/Item-1-:-Business-Plan#triet-nyugen--developer)
-* [Sarthak Adhikari]
+* [Sarthak Adhikari](https://github.com/adhikarisarthak/tip_it_right/wiki/Item-1-:-Business-Plan#sarthak-adhikari--developer)
 
 ## ✒ Table of Contents
 [[Item 1 : Business Plan]]
